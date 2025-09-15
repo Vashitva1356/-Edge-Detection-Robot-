@@ -22,6 +22,8 @@ Controlled by Arduino UNO and L298N motor driver.
 - Motors: M1a → D4, M1b → D5, M2a → D6, M2b → D7  
 - IR Sensors: IR1 → D11, IR2 → D10
 
+## 💻 Arduino Code
+Complete code in `EdgeDetection.ino`
 
 ## 🚀 How to Run
 1. Clone the repository:  
